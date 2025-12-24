@@ -1,0 +1,3 @@
+,test,LR_statistic,p_value,reject_null,T,N,expected_violations,violation_ratio,actual_violation_rate,expected_violation_rate,LR_independence,LR_conditional,p_value_independence,p_value_conditional,reject_independence,reject_conditional,pi0,pi1,transition_counts
+0,Kupiec Unconditional Coverage,2.7754481950950094,0.09571985887491874,False,1002.0,62.0,50.100000000000044,1.2375249500997993,0.06187624750499002,0.050000000000000044,,,,,,,,,
+1,Christoffersen Conditional Coverage,,,,,,,,,,-2.44693037292501,0.32851782216999936,1.0,0.8485223016076714,False,False,0.058572949946751864,0.11290322580645161,"{'n00': 884, 'n01': 55, 'n10': 55, 'n11': 7}"

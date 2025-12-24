@@ -1,0 +1,2 @@
+[console_scripts]
+run-pipeline = examples.run_pipeline:main

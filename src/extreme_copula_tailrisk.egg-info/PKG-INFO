@@ -1,0 +1,74 @@
+Metadata-Version: 2.4
+Name: extreme-copula-tailrisk
+Version: 0.1.0
+Summary: Extreme Value & Copula-Based Tail Risk with CVaR Optimization
+Home-page: https://github.com/example/extreme-copula-tailrisk
+Author: Financial Risk Modeling Team
+Author-email: risk@example.com
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Financial and Insurance Industry
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Topic :: Office/Business :: Financial
+Classifier: Topic :: Scientific/Engineering :: Mathematics
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: scipy>=1.7.0
+Requires-Dist: scikit-learn>=1.0.0
+Requires-Dist: statsmodels>=0.13.0
+Requires-Dist: arch>=5.0.0
+Requires-Dist: pyextremes>=2.0.0
+Requires-Dist: cvxpy>=1.2.0
+Requires-Dist: matplotlib>=3.5.0
+Requires-Dist: seaborn>=0.11.0
+Requires-Dist: plotly>=5.6.0
+Requires-Dist: tqdm>=4.62.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: joblib>=1.1.0
+Requires-Dist: yfinance>=0.1.87
+Provides-Extra: dev
+Requires-Dist: pytest>=6.0; extra == "dev"
+Requires-Dist: pytest-cov>=2.0; extra == "dev"
+Requires-Dist: black>=21.0; extra == "dev"
+Requires-Dist: flake8>=3.8; extra == "dev"
+Requires-Dist: mypy>=0.800; extra == "dev"
+Provides-Extra: docs
+Requires-Dist: sphinx>=4.0; extra == "docs"
+Requires-Dist: sphinx-rtd-theme>=0.5; extra == "docs"
+Requires-Dist: nbsphinx>=0.8; extra == "docs"
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: provides-extra
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# Extreme Value & Copula-Based Tail Risk with CVaR Optimization
+
+## Project Overview
+A comprehensive pipeline for tail-risk modeling and optimization using Extreme Value Theory (EVT) and Copula methods.
+
+## Features
+- Univariate extreme-value analysis with Generalized Pareto Distribution (GPD)
+- Systematic threshold selection using mean excess plots
+- Copula modeling (Gaussian, t, and Vine copulas)
+- CVaR portfolio optimization using Rockafellar-Uryasev method
+- Backtesting with Kupiec and Christoffersen tests
+- Stress testing with shocked dependence structures
+
+## Installation
+```bash
+pip install -r requirements.txt

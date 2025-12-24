@@ -1,0 +1,8 @@
+README.md
+setup.py
+src/extreme_copula_tailrisk.egg-info/PKG-INFO
+src/extreme_copula_tailrisk.egg-info/SOURCES.txt
+src/extreme_copula_tailrisk.egg-info/dependency_links.txt
+src/extreme_copula_tailrisk.egg-info/entry_points.txt
+src/extreme_copula_tailrisk.egg-info/requires.txt
+src/extreme_copula_tailrisk.egg-info/top_level.txt
